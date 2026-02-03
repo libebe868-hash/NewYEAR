@@ -1,0 +1,72 @@
+{
+  "prizes": [
+    {
+      "id": 1,
+      "title": "特等奖：苹果手机一台",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iphone%2015%20pro%20max%20gold&image_size=square",
+      "count": 1,
+      "winner": "",
+      "probability": 5
+    },
+    {
+      "id": 2,
+      "title": "一等奖：1000元红包",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=red%20envelope%20money%20cash&image_size=square",
+      "count": 1,
+      "winner": "",
+      "probability": 5
+    },
+    {
+      "id": 3,
+      "title": "二等奖：600元红包",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=red%20packet%20lucky%20money&image_size=square",
+      "count": 2,
+      "winner": "",
+      "probability": 10
+    },
+    {
+      "id": 4,
+      "title": "三等奖：300元红包",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=red%20envelope%20small%20amount&image_size=square",
+      "count": 3,
+      "winner": "",
+      "probability": 15
+    },
+    {
+      "id": 5,
+      "title": "幸运奖：200元红包",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=lucky%20money%20200&image_size=square",
+      "count": 13,
+      "winner": "",
+      "probability": 65
+    }
+  ],
+  "participants": [
+    "张海迪",
+    "卢林鑫",
+    "丁瑞瑞",
+    "胡芳",
+    "盛金雪",
+    "刘承醒",
+    "高国利",
+    "乔磊",
+    "丁双印",
+    "鲁影",
+    "金锁",
+    "张翠",
+    "屈加利",
+    "冯肓林",
+    "陈田",
+    "吴德强",
+    "钟晓妍",
+    "谢海全",
+    "曹新娟",
+    "曾东苹"
+  ],
+  "settings": {
+    "lotteryName": "2026年会砸金蛋抽奖",
+    "bgColor": "#1a1a2e",
+    "textColor": "#ffffff",
+    "buttonColor": "#e94560"
+  }
+}
